@@ -30,9 +30,9 @@
     "@testing-library/react": "^16.3.3",
     "@testing-library/user-event": "^14.6.13",
     "@typescript-eslint/parser": "^8.74.0",
-    "@vitest/coverage-v8": "^5.1.1",
-    "eslint": "^10.15.0",
-    "eslint-plugin-astro": "^3.2.1",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^10.16.0",
+    "eslint-plugin-astro": "^3.2.3",
     "eslint-plugin-jsx-a11y": "^6.10.2",
     "eslint-plugin-jsx-a11y-x": "^0.2.0",
     "eslint-plugin-react-hooks": "^7.1.1",
@@ -41,11 +41,11 @@
     "png-to-ico": "^2.1.8",
     "prettier": "^3.10.1",
     "prettier-plugin-astro": "^1.1.2",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.74.0",
-    "vitest": "^5.1.1",
-    "wrangler": "^4.168.0"
+    "vitest": "^5.1.2",
+    "wrangler": "^4.169.1"
   },
   "allowScripts": {
     "esbuild@0.28.2": true,
